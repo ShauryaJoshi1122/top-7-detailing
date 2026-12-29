@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | TOP 7 DETAILING</title>
+  <meta name="description" content="Contact TOP 7 DETAILING for premium automotive care. Book detailing services, get directions, and get in touch.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital@0;1&family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#F59E0B',
+            accent: '#EF4444',
+            surface: '#F8FAFC',
+            ink: '#0F172A'
+          },
+          fontFamily: {
+            heading: ['Fraunces', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ============================ STICKY HEADER ============================ -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <!-- Brand Mark + Text -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Icon (compact) -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <rect x="6" y="6" width="20" height="20" rx="4"/>
+          <path d="M10 14L16 20L22 14"/>
+          <circle cx="16" cy="16" r="5"/>
+        </svg>
+        <span class="text-primary text-xl font-bold tracking-tight">TOP 7 DETAILING</span>
+      </div>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Home</a>
+        <a href="about.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">About</a>
+        <a href="services.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Services</a>
+        <a href="reviews.html" class="text-slate-600 hover:text-primary transition-colors text-sm font-medium">Reviews</a>
+        <a href="contact.html" class="text-primary font-semibold">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-4">
+        <a href="tel:083473 44522" class="relative inline-flex items-center rounded-full border border-primary px-4 py-2 text-sm font-medium text-primary hover:bg-primary/10 transition-all">
+          <span class="relative">Call Now</span>
+        </a>
+        <a href="contact.html" class="relative inline-flex items-center rounded-full border border-secondary px-4 py-2 text-sm font-medium text-secondary hover:bg-secondary/10 transition-all">
+          <span class="relative">Book Visit</span>
+        </a>
+      </div>
+    </div>
+    <!-- Mobile Hamburger -->
+    <button id="mobileMenuBtn" class="md:hidden p-2" aria-controls="mobileMenu" aria-expanded="false">
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.5">
+        <line x1="5" y1="5" x2="25" y2="25"/>
+        <line x1="5" y1="25" x2="25" y2="5"/>
+      </svg>
+    </button>
+  </header>
+
+  <!-- ============================ MOBILE DRAWER ============================ -->
+  <div id="mobileMenu" class="fixed inset-0 z-40 bg-white hidden overflow-y-auto">
+    <div class="flex flex-col h-full p-6 pt-12 gap-4">
+      <a href="index.html" class="text-primary text-2xl font-bold tracking-tight">TOP 7 DETAILING</a>
+      <a href="about.html" class="text-slate-700 hover:text-primary transition-colors text-lg">About</a>
+      <a href="services.html" class="text-slate-700 hover:text-primary transition-colors text-lg">Services</a>
+      <a href="reviews.html" class="text-slate-700 hover:text-primary transition-colors text-lg">Reviews</a>
+      <a href="contact.html" class="text-primary font-semibold">Contact</a>
+      <div class="mt-8">
+        <a href="tel:083473 44522" class="text-primary inline-flex items-center gap-2 hover:text-secondary transition-colors">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.34 8.08 8.08 0 0 0 1.16 4.89 2 2 0 0 1-.08 2.12L2 22l4-4 1.41 1.41a2 2 0 0 1-2.12 2.2L2 12l6-6z"/></svg>
+          <span>Call Now</span>
+        </a>
+        <a href="https://wa.me/918347344522" class="text-secondary inline-flex items-center gap-2 hover:text-primary transition-colors mt-2">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 2.18 2 19.79 19.79 0 0 1 5.71 5.37a2 2 0 0 1 2.18 2 19.5 19.5 0 0 1 6 6c.47-.13 1.01-.19 1.53-.19a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.34 8.08 8.08 0 0 0 1.16 4.89 2 2 0 0 1-.08 2.12L22 2l-4 4-1.41 1.41a2 2 0 0 1-2.2-2.12z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================ HERO SECTION ============================ -->
+  <section class="pt-32 md:pt-48 pb-24 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-secondary text-sm uppercase tracking-wider mb-4">Contact & Booking</p>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight text-ink mb-6">
+            Get in Touch<br>
+            <span class="text-secondary">Restore Your Ride’s Confidence</span>
+          </h1>
+          <p class="text-slate-600 text-lg leading-relaxed mb-8 max-w-xl">
+            Ready to give your vehicle the premium care it deserves? Use the form below to request a booking, or contact us directly.
+          </p>
+          <!-- Quick Action Cards -->
+          <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
+            <a href="tel:083473 44522" class="group rounded-xl border border-primary/30 hover:border-primary/50 transition-colors p-4 flex items-center gap-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.5 19.5 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.34 8.08 8.08 0 0 0 1.16 4.89 2 2 0 0 1-.08 2.12L2 22l4-4 1.41 1.41a2 2 0 0 1-2.12 2.2L2 12l6-6z"/></svg>
+              <span>
+                <span class="font-medium">083473 44522</span>
+                <span class="text-xs text-slate-500">Direct Line</span>
+              </span>
+            </a>
+            <a href="https://wa.me/918347344522" class="group rounded-xl border border-secondary/30 hover:border-secondary/50 transition-colors p-4 flex items-center gap-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.77 15.3a1.69 1.69 0 0 0 .1 0 1.69 1.69 0 0 0-.3-1.37 1.69 1.69 0 0 0-1.65-.55H5.23a1.69 1.69 0 0 0-1.65.55 1.69 1.69 0 0 0-.3 1.37 1.69 1.69 0 0 0 .1 0 1.69 1.69 0 0 0 .96 1.35 1.69 1.69 0 0 0 1.52.25h8.53a1.69 1.69 0 0 0 .96-1.35 1.69 1.69 0 0 0 .56-1.37zM7.33 7.33a1.74 1.74 0 0 1 2.45 0 1.74 1.74 0 0 1 0 2.45 1.74 1.74 0 0 1-2.45 0 1.74 1.74 0 0 1 0-2.45zM3 9.38a1.74 1.74 0 0 1 2.45 0 1.74 1.74 0 0 1 0 2.45 1.74 1.74 0 0 1-2.45 0 1.74 1.74 0 0 1 0-2.45z"/></svg>
+              <span>
+                <span class="font-medium">918347344522</span>
+                <span class="text-xs text-slate-500">WhatsApp</span>
+              </span>
+            </a>
+            <div class="group rounded-xl border border-slate-200 p-4 flex items-center gap-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/></svg>
+              <span>
+                <span class="font-medium">7, Vasna Bhayli Canal Rd,</span>
+                <span class="text-xs text-slate-500">Vasant Vihar, Vadodara</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map Embed -->
+        <div class="rounded-2xl overflow-hidden bg-white shadow-lg shadow-slate-900/5">
+          <iframe
+            width="100%"
+            height="420"
+            style="border:0"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=TOP%207%20DETAILING%207%2C%20Vasna%20Bhayli%20Canal%20Rd%2C%20Vasant%20Vihar%2C%20Bhayli%2C%20Vadodara%2C%20Gujarat%20391410&output=embed">
+          </iframe>
+          <div class="p-4 text-center">
+            <a href="https://www.google.com/maps/place/TOP+7+DETAILING/data!3m6!1s0x395fc9a1bd9fa02d:0x4e656cdce8e558e4!8m2!3d22.2957587!4d73.1295862!16s%2Fg%2F11l28yjf2c" class="text-secondary hover:text-primary transition-colors text-sm inline-flex items-center gap-1">
+              Open in Google Maps
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-3 3A5 5 0 0 0 10 13z"/></path><polyline points="14 3 14 8 20 8"/></polyline>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ BOOKING FORM SECTION ============================ -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-start">
+        <div>
+          <p class="text-secondary text-sm uppercase tracking-wider mb-4">Book Your Service</p>
+          <h2 class="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight text-ink mb-6">Schedule Your Detailing</h2>
+          <p class="text-slate-600 text-lg leading-relaxed mb-8 max-w-xl">
+            Choose your service, pick a date and time, and we'll get back to you to confirm.
+          </p>
+          <!-- Booking Form -->
+          <form id="bookingForm" novalidate>
+            <div class="space-y-5">
+              <div>
+                <label for="fullName" class="block text-sm font-medium text-slate-700 mb-2">Full Name</label>
+                <input type="text" id="fullName" name="fullName" required
+                  class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-colors"
+                  placeholder="John Doe">
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-medium text-slate-700 mb-2">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required
+                  class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-colors"
+                  placeholder="98765 43210">
+              </div>
+              <div>
+                <label for="service" class="block text-sm font-medium text-slate-700 mb-2">Select Service</label>
+                <select id="service" name="service" required
+                  class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-colors appearance-none bg-white">
+                  <option value="" disabled selected>-- Choose a service --</option>
+                  <optgroup label="Premium Services">
+                    <option value="Premium Detailing">Premium Detailing</option>
+                    <option value="Paint Correction">Paint Correction</option>
+                    <option value="Ceramic Coating">Ceramic Coating</option>
+                  </optgroup>
+                  <optgroup label="Specialized Services">
+                    <option value="Interior Deep Clean">Interior Deep Clean</option>
+                    <option value="Headlight Restoration">Headlight Restoration</option>
+                    <option value="Paint Protection Film">Paint Protection Film</option>
+                  </optgroup>
+                </select>
+              </div>
+              <div>
+                <label for="datetime" class="block text-sm font-medium text-slate-700 mb-2">Preferred Date & Time</label>
+                <input type="datetime-local" id="datetime" name="datetime" required
+                  class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-colors">
+              </div>
+              <div>
+                <label for="message" class="block text-sm font-medium text-slate-700 mb-2">Message (Optional)</label>
+                <textarea id="message" name="message" rows="3"
+                  class="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm focus:ring-2 focus:ring-primary focus:border-transparent transition-colors resize-none"
+                  placeholder="Any special requests?"></textarea>
+              </div>
+              <button type="submit"
+                class="w-full rounded-xl bg-primary py-3 px-6 text-white font-medium text-sm uppercase tracking-wider hover:bg-primary/90 transition-all focus:outline-none focus:ring-2 focus:ring-primary/50">
+                Submit Booking
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="space-y-6">
+          <div>
+            <h3 class="text-2xl font-bold text-ink mb-4">Our Services</h3>
+            <ul class="space-y-3 text-sm text-slate-700">
+              <li><strong>Premium Detailing</strong> - Complete exterior and interior rejuvenation for lasting shine.</li>
+              <li><strong>Paint Correction</strong> - Multi-stage polishing to remove swirls, scratches, and oxidation.</li>
+              <li><strong>Ceramic Coating</strong> - Professional-grade liquid polymer application for long-term protection.</li>
+              <li><strong>Interior Deep Clean</strong> - Steam cleaning and conditioning of all cabin surfaces and fabrics.</li>
+              <li><strong>Headlight Restoration</strong> - Polishing and sealing to restore clarity to cloudy headlights.</li>
+              <li><strong>Paint Protection Film</strong> - Clear film application to vulnerable areas to prevent rock chips.</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold text-ink mb-4">Business Hours</h3>
+            <p class="text-slate-600">Mon - Sat: By Appointment / Call for Hours</p>
+          </div>
+          <div>
+            <h3 class="text-2xl font-bold text-ink mb-4">Location</h3>
+            <p class="text-slate-600">7, Vasna Bhayli Canal Rd,<br>
+              Vasant Vihar, Bhayli, Vadodara - 391410</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="bg-ink text-white">
+    <div class="max-w-7xl mx-auto px-6 py-12">
+      <div class="grid md:grid-cols-2 gap-12">
+        <div class="md:col-span-1">
+          <div class="flex items-center gap-2 mb-6">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="6" y="6" width="20" height="20" rx="4"/>
+              <path d="M10 14L16 20L22 14"/>
+              <circle cx="16" cy="16" r="5"/>
+            </svg>
+            <span class="text-2xl font-bold tracking-tick">TOP 7 DETAILING</span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Premium automotive care specializing in detailing, correction, and protection for your prized possession.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-slate-200 mb-4">Quick Links</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-primary transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-8 pt-8 border-t border-slate-900/10">
+        <div class="grid grid-cols-2 gap-4 text-slate-400 text-sm">
+          <div>
+            <p class="font-medium">Address</p>
+            <p>7, Vasna Bhayli Canal Rd, Vasant Vihar, Bhayli, Vadodara, Gujarat 391410</p>
+          </div>
+          <div>
+            <p class="font-medium">Contact</p>
+            <p>083473 44522</p>
+            <p>918347344522 (WhatsApp)</p>
+          </div>
+        </div>
+        <p class="mt-4 text-slate-500 text-center text-xs">© 2024 TOP 7 DETAILING. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================ FLOATING WHATSAPP & SCRIPTS ============================ -->
+  <button id="floatingWhatsApp"
+    class="fixed bottom-6 right-6 rounded-full bg-secondary px-5 py-3 text-white font-medium text-sm shadow-lg shadow-slate-900/5 hover:bg-accent transition-all z-50"
+    aria-label="WhatsApp us">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.77 15.3a1.69 1.69 0 0 0 .1 0 1.69 1.69 0 0 0-.3-1.37 1.69 1.69 0 0 0-1.65-.55H5.23a1.69 1.69 0 0 0-1.65.55 1.69 1.69 0 0 0-.3 1.37 1.69 1.69 0 0 0 .1 0 1.69 1.69 0 0 0 .96 1.35 1.69 1.69 0 0 0 1.52.25h8.53a1.69 1.69 0 0 0 .96-1.35 1.69 1.69 0 0 0 .56-1.37zM7.33 7.33a1.74 1.74 0 0 1 2.45 0 1.74 1.74 0 0 1 0 2.45 1.74 1.74 0 0 1-2.45 0 1.74 1.74 0 0 1 0-2.45z"/></svg>
+    WhatsApp
+  </button>
+
+  <script>
+    // Mobile Hamburger Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+        mobileMenu.classList.toggle('hidden', isExpanded);
+        mobileMenu.classList.toggle('block', !isExpanded);
+      });
+    }
+
+    // Close mobile menu on link click
+    document.querySelectorAll('#mobileMenu a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenu.classList.add('hidden');
+        mobileMenu.classList.remove('block');
+      });
+    });
+
+    // Form Submission Handling
+    const bookingForm = document.getElementById('bookingForm');
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const formData = new FormData(this);
+        const name = formData.get('fullName');
+        const phone = formData.get('phone');
+        const service = formData.get('service');
+        const datetime = formData.get('datetime');
+        const message = formData.get('message');
+        
+        // Build WhatsApp link if phone exists
+        const phoneNorm = phone.replace(/\s+/g, '');
+        const waUrl = phoneNorm ? `https://wa.me/${phoneNorm}?text=Booking%20Inquiry%0A%0AName%3A%20${encodeURIComponent(name)}%0AService%3A%20${encodeURIComponent(service)}%0APreferred%20Date%20%26%20Time%3A%20${encodeURIComponent(datetime)}` : null;
+        
+        // Show confirmation
+        const confirmationMsg = `
+          <div class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center">
+            <div class="bg-white rounded-2xl p-8 max-w-sm w-full text-center shadow-lg shadow-slate-900/5">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="mx-auto mb-4 text-secondary">
+                <path d="M20 6L9 17l-5-5"/>
+              </svg>
+              <h3 class="text-2xl font-bold text-ink mb-3">Booking Submitted</h3>
+              <p class="text-slate-600 text-sm mb-6">Thank you ${name}! Your booking request has been received.</p>
+              <p class="text-sm text-slate-500 mb-4">Service: ${service}</p>
+              <p class="text-sm text-slate-500 mb-4">Preferred Time: ${datetime}</p>
+              ${phoneNorm ? `<p class="text-sm text-slate-500 mb-4">We'll contact you at ${phone} via call or WhatsApp.</p>` : ''}
+              <p class="text-sm text-slate-500">Our team will confirm your appointment within 24 hours.</p>
+              <button id="confirmCloseBtn"
+                class="w-full rounded-xl bg-primary py-2 px-6 text-white font-medium text-sm uppercase tracking-wider hover:bg-primary/90 transition-all">
+                Close
+              </button>
+            </div>
+          </div>
+        `;
+        
+        document.body.insertAdjacentHTML('beforeend', confirmationMsg);
+        
+        // Handle WhatsApp open if phone exists
+        if (waUrl) {
+          setTimeout(() => {
+            window.open(waUrl, '_blank');
+          }, 300);
+        }
+        
+        // Close button
+        const closeBtn = document.getElementById('confirmCloseBtn');
+        if (closeBtn) {
+          closeBtn.addEventListener('click', () => {
+            const modal = closeBtn.closest('.fixed');
+            if (modal) modal.remove();
+          });
+        }
+        
+        // Auto-remove after 8 seconds
+        setTimeout(() => {
+          const modal = document.querySelector('.fixed.inset-0');
+          if (modal) modal.remove();
+        }, 8000);
+      });
+    }
+
+    // IntersectionObserver for scroll reveal
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    // Reveal elements on load
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealElements = document.querySelectorAll('[style*="opacity: 0"]');
+      revealElements.forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'translateY(0)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      });
+    });
+  </script>
+</body>
+</html>

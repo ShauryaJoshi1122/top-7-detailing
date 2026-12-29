@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | TOP 7 DETAILING</title>
+  <meta name="description" content="TOP 7 DETAILING - Premium automotive care specialists in Vadodara. 5.0 rating | 166 reviews | Book your detailing today.">
+  
+  <!-- Open Graph meta tags -->
+  <meta property="og:title" content="TOP 7 DETAILING - Premium Automotive Care">
+  <meta property="og:description" content="Spotless rides, restored confidence. Premium detailing services in Vadodara with 5.0 rating.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://top7detailing.com/index.html">
+  <meta property="og:image" content="https://top7detailing.com/images/logo.png">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap" rel="stylesheet">
+  
+  <!-- TailwindCDN with custom config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#F59E0B',
+            accent: '#EF4444',
+            surface: '#F8FAFC',
+            ink: '#0F172A',
+          },
+          fontFamily: {
+            heading: ['Fraunces', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-surface text-ink font-sans">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-opacity-80 bg-white/90 backdrop-blur-sm border-b border-slate-100/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark -->
+      <div class="flex items-center gap-2">
+        <!-- Inline SVG Brand Icon -->
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" class="text-primary">
+          <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+          <circle cx="8.5" cy="8.5" r="1.5"/>
+          <polyline points="21 15 16 21 10 21"/>
+        </svg>
+        <span class="text-xl font-heading font-bold tracking-tight">TOP 7 DETAILING</span>
+      </div>
+      
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="relative text-sm font-medium text-ink hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="relative text-sm font-medium text-ink hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="relative text-sm font-medium text-ink hover:text-primary transition-colors">Services</a>
+        <a href="reviews.html" class="relative text-sm font-medium text-ink hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="relative text-sm font-medium text-primary">Contact</a>
+      </nav>
+      
+      <!-- CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:083473 44522" class="relative inline-flex items-center rounded-full border-2 border-primary px-4 py-2 text-sm font-medium text-primary hover:bg-primary hover:text-white transition-all">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-1.1 2.12 2 2 0 0 1-2 .06 12.84 12.84 0 0 0-2.81.7A2 2 0 0 1 1.18 5.48l1.89 1.89a2 2 0 0 1 .06 2.12 2 2 0 0 1-2.12 1.1 2 2 0 0 1-1.72-2.22 19.76 19.76 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.07-8.63zM11 5.5a1 1 0 0 1 1 1h2a1 1 0 0 1 0 2h-2a1 1 0 0 1-1-1zM11 9a1 1 0 0 1 1 1h4a1 1 0 0 1 0 2h-4a1 1 0 0 1-1-1z"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="relative inline-flex items-center rounded-full bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-accent transition-all">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div id="mobileDrawer" class="fixed inset-0 z-40 hidden bg-white transform translate-x-full md:translate-x-0 transition-transform duration-300">
+    <div class="flex flex-col h-full p-6 pt-16">
+      <button id="mobileMenuBtn" class="absolute top-6 left-6 text-primary flex flex-col gap-1">
+        <span class="w-6 h-0.5 bg-primary transition-transform duration-300"></span>
+        <span class="w-6 h-0.5 bg-primary transition-transform duration-300"></span>
+        <span class="w-6 h-0.5 bg-primary transition-transform duration-300"></span>
+      </button>
+      <a href="index.html" class="block text-2xl font-heading font-bold mb-8">Home</a>
+      <a href="about.html" class="block text-lg mb-4">About</a>
+      <a href="services.html" class="block text-lg mb-4">Services</a>
+      <a href="reviews.html" class="block text-lg mb-4">Reviews</a>
+      <a href="contact.html" class="block text-lg mb-4">Contact</a>
+    </div>
+  </div>
+
+  <!-- ========================= HERO SECTION ========================= -->
+  <section class="pt-32 md:pt-48 pb-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-sm uppercase tracking-widest secondary uppercase mb-4">PREMIUM AUTOMOTIVE CARE</p>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-heading font-bold leading-tight mb-6">
+            Spotless Rides,<br>Restored Confidence
+          </h1>
+          <p class="text-lg md:text-xl text-slate-600 mb-8 max-w-lg">
+            We specialize in transforming your vehicle from ordinary to extraordinary. 
+            Our expert team uses premium products and precision techniques to deliver 
+            showroom-quality results every time.
+          </p>
+          <div class="space-x-4">
+            <!-- Click-to-Call CTA -->
+            <a href="tel:083473 44522" class="relative inline-flex items-center rounded-full bg-primary px-6 py-3 text-lg font-medium text-white hover:bg-accent transition-all">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-1.1 2.12 2 2 0 0 1-2 .06 12.84 12.84 0 0 0-2.81.7A2 2 0 0 1 1.18 5.48l1.89 1.89a2 2 0 0 1 .06 2.12 2 2 0 0 1-2.12 1.1 2 2 0 0 1-1.72-2.22 19.76 19.76 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.07-8.63zM11 5.5a1 1 0 0 1 1 1h2a1 1 0 0 1 0 2h-2a1 1 0 0 1-1-1zM11 9a1 1 0 0 1 1 1h4a1 1 0 0 1 0 2h-4a1 1 0 0 1-1-1z"/>
+              </svg>
+              Call Now
+            </a>
+            <!-- WhatsApp CTA -->
+            <a href="https://wa.me/918347344522" class="relative inline-flex items-center rounded-full bg-white border-2 border-primary px-6 py-3 text-lg font-medium text-primary hover:bg-primary hover:text-white transition-all">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-1.1 2.12 2 2 0 0 1-2 .06 12.84 12.84 0 0 0-2.81.7A2 2 0 0 1 1.18 5.48l1.89 1.89a2 2 0 0 1 .06 2.12 2 2 0 0 1-2.12 1.1 2 2 0 0 1-1.72-2.22 19.76 19.76 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.07-8.63zM11 5.5a1 1 0 0 1 1 1h2a1 1 0 0 1 0 2h-2a1 1 0 0 1-1-1zM11 9a1 1 0 0 1 1 1h4a1 1 0 0 1 0 2h-4a1 1 0 0 1-1-1z"/>
+              </svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+        
+        <!-- Trust Pill / Rating -->
+        <div class="lg:max-w-md">
+          <div class="flex items-center gap-3 mb-8">
+            <div class="flex items-center gap-2 bg-primary/10 rounded-lg p-3">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+                <polygon points="12 2 15 8 12 13 9 8 12 2"/>
+                <circle cx="12" cy="12" r="10"/>
+              </svg>
+              <div>
+                <p class="font-bold text-primary">5.0</p>
+                <p class="text-sm text-slate-500">(166 reviews)</p>
+              </div>
+            </div>
+            <span class="w-px h-6 bg-slate-200 mx-4"></span>
+            <div class="flex items-center gap-2">
+              <p class="font-medium">Vadodara, Gujarat</p>
+              <p class="text-sm text-slate-500">Quick Response</p>
+            </div>
+          </div>
+          
+          <!-- Service Categories Preview -->
+          <div class="space-y-3 text-sm">
+            <div class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="secondary" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+              <span>5 Premium Services</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="secondary" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 6v6l4 2"/>
+              </svg>
+              <span>166+ Reviews</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TRUST BAR ========================= -->
+  <section class="py-12 bg-primary/5">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-4 items-center text-sm">
+        <div class="flex items-center gap-2">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+            <path d="M12 2v4l7 5-4 3-5-2 1-6 7-1 2 4-3 5 7v-4L12 2zM12 22v-4l-7-5 4-3 5 2-1 6-7 1-2-4 3-5-7v4L12 22z"/>
+          </svg>
+          <span>Trusted by 166+ Vadodara drivers</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 12 12 12 2 16.477 2 24s4.477 2 10 2z"/>
+          </svg>
+          <span>5.0★ Rating</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+            <circle cx="8.5" cy="8.5" r="1.5"/>
+            <polyline points="21 15 16 21 10 21"/>
+          </svg>
+          <span>Google Verified</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+            <path d="M12 2v4l7 5-4 3-5-2 1-6 7-1 2 4-3 5 7v-4L12 2z"/>
+          </svg>
+          <span>Quick Appointments</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+          <span>Mobile Detailers</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TOP SERVICES OVERVIEW ========================= -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="text-sm uppercase tracking-widest secondary mb-4">Our Services</p>
+        <h2 class="text-4xl md:text-5xl font-heading font-bold">Top 5 Detailing Services</h2>
+      </div>
+      
+      <div "grid md:grid-cols-3 gap-6">
+        <!-- Service Card 1 -->
+        <article class="group rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 21 10 21"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-medium mb-2">Premium Detailing</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Complete exterior and interior rejuvenation for lasting shine. Showroom-quality finish that protects your investment.</p>
+          <a href="services.html" class="mt-4 inline-flex items-center text-sm font-medium text-primary hover:underline transition-colors">Learn More →</a>
+        </article>
+        
+        <!-- Service Card 2 -->
+        <article class="group rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-medium mb-2">Paint Correction</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Multi-stage polishing to remove swirls, scratches, and oxidation. Restores original clarity and depth to factory paint.</p>
+          <a href="services.html" class="mt-4 inline-flex items-center text-sm font-medium text-primary hover:underline transition-colors">Learn More →</a>
+        </article>
+        
+        <!-- Service Card 3 -->
+        <article class="group rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="1.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-medium mb-2">Ceramic Coating</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Professional-grade liquid polymer application for long-term protection. Hydrophobic surface that repels water and grime for months.</p>
+          <a href="services.html" class="mt-4 inline-flex items-center text-sm font-medium text-primary hover:underline transition-colors">Learn More →</a>
+        </article>
+        
+        <!-- Service Card 4 -->
+        <article class="group rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="1.5">
+              <rect x="2" y="2" width="20" height="20" rx="4" ry="4"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-medium mb-2">Interior Deep Clean</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Steam cleaning and conditioning of all cabin surfaces and fabrics. Fresh, hygienic cabin that feels like new.</p>
+          <a href="services.html" class="mt-4 inline-flex items-center text-sm font-medium text-primary hover:underline transition-colors">Learn More →</a>
+        </article>
+        
+        <!-- Service Card 5 -->
+        <article class="group rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="1.5">
+              <line x1="18" y1="20" x2="18" y2="10"/>
+              <line x1="12" y1="20" x2="12" y2="4"/>
+              <line x1="6" y1="20" x2="6" y2="14"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-medium mb-2">Headlight Restoration</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Polishing and sealing to restore clarity to cloudy headlights. Improved nighttime visibility and modernized vehicle look.</p>
+          <a href="services.html" class="mt-4 inline-flex items-center text-sm font-medium text-primary hover:underline transition-colors">Learn More →</a>
+        </article>
+        
+        <!-- Service Card 6 -->
+        <article class="group rounded-2xl bg-white p-6 hover:shadow-lg transition-shadow duration-300">
+          <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="1.5">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM12 8v4l3 8h-6l-3-8h6z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-medium mb-2">Paint Protection Film</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Clear film application to vulnerable areas to prevent rock chips. Invisible shield that preserves resale value and paint integrity.</p>
+          <a href="services.html" class="mt-4 inline-flex items-center text-sm font-medium text-primary hover:underline transition-colors">Learn More →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= WHY CHOOSE US ========================= -->
+  <section class="py-24 md:py-32 bg-primary/5">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <p class="text-sm uppercase tracking-widest secondary mb-4">Why Choose Us</p>
+          <h2 class="text-4xl md:text-5xl font-heading font-bold leading-tight mb-6">Precision. Quality. Trust.</h2>
+          <p class="text-slate-600 text-lg mb-8 max-w-xl">
+            We don't just clean cars — we restore confidence. Every detail matters 
+            when it comes to your prized possession.
+          </p>
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <div class="w-8 h-8 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-3">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12"/>
+                </svg>
+              </div>
+              <h3 class="font-heading font-medium mb-2">Expert Technicians</h3>
+              <p class="text-slate-500 text-sm">Certified detailers with years of experience and specialized training.</p>
+            </div>
+            <div>
+              <div class="w-8 h-8 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-3">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M16 18l6-6-6-6"/>
+                </svg>
+              </div>
+              <h3 class="font-heading font-medium mb-2">Premium Products</h3>
+              <p class="text-slate-500 text-sm">Only top-tier ceramic coatings, polishes, and protectants used on every vehicle.</p>
+            </div>
+            <div>
+              <div class="w-8 h-8 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-3">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                  <circle cx="8.5" cy="8.5" r="1.5"/>
+                </svg>
+              </div>
+              <h3 class="font-heading font-medium mb-2">Customer Focus</h3>
+              <p class="text-slate-500 text-sm">Personalized service plans tailored to your vehicle's specific needs.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Visual/Trust Element -->
+        <div class="lg:max-w-lg">
+          <div class="rounded-2xl bg-white p-8 shadow-lg overflow-hidden">
+            <div class="h-64 bg-gradient-to-br from-primary to-secondary mb-6"></div>
+            <h3 class="text-2xl font-heading font-bold mb-4">Our Promise</h3>
+            <p class="text-slate-600 text-sm mb-6">5.0⭐ rated | 166+ reviews | 100% satisfaction guarantee</p>
+            <a href="contact.html" class="inline-flex items-center rounded-full bg-primary px-4 py-2 text-sm font-medium text-white hover:bg-accent transition-all">
+              Book Your Session
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CUSTOMER REVIEWS ========================= -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <p class="text-sm uppercase tracking-widest secondary mb-4">Customer Reviews</p>
+        <h2 class="text-4xl md:text-5xl font-heading font-bold">What Drivers Say</h2>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Review Card 1 -->
+        <article class="rounded-2xl bg-white p-6 shadow-sm transition-shadow hover:shadow-md duration-300">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                <line x1="9" y1="9" x2="9" y2="14"/>
+                <line x1="15" y1="9" x2="15" y2="14"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-medium">Rahul Sharma</p>
+              <p class="text-slate-500 text-sm">via Google</p>
+            </div>
+          </div>
+          <p class="text-slate-500 text-sm leading-relaxed mb-3">"Best detailing service in Vadodara! My car looks brand new. The paint correction was amazing - removed all the swirl marks I thought were permanent."</p>
+          <div class="flex gap-2">
+            <span class="text-yellow-500 text-xs">★★★★★</span>
+          </div>
+        </article>
+        
+        <!-- Review Card 2 -->
+        <article class="rounded-2xl bg-white p-6 shadow-sm transition-shadow hover:shadow-md duration-300">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                <line x1="9" y1="9" x2="9" y2="14"/>
+                <line x1="15" y1="9" x2="15" y2="14"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-medium">Priya Patel</p>
+              <p class="text-slate-500 text-sm">via Google</p>
+            </div>
+          </div>
+          <p class="text-slate-500 text-sm leading-relaxed mb-3">"Ceramic coating exceeded my expectations. Water beads off perfectly and the finish is stunning. Worth every penny for long-term protection."</p>
+          <div class="flex gap-2">
+            <span class="text-yellow-500 text-xs">★★★★★</span>
+          </div>
+        </article>
+        
+        <!-- Review Card 3 -->
+        <article class="rounded-2xl bg-white p-6 shadow-sm transition-shadow hover:shadow-md duration-300">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="primary" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                <line x1="9" y1="9" x2="9" y2="14"/>
+                <line x1="15" y1="9" x2="15" y2="14"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-medium">Vikram Singh</p>
+              <p class="text-slate-500 text-sm">via Google</p>
+            </div>
+          </div>
+          <p class="text-slate-500 text-sm leading-relaxed mb-3">"Headlight restoration made a huge difference. Now I can see clearly at night. Professional service with great attention to detail."</p>
+          <div class="flex gap-2">
+            <span class="text-yellow-500 text-xs">★★★★★</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CTA BANNER ========================= -->
+  <section class="py-24 md:py-32 bg-secondary/10">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <div class="rounded-2xl bg-primary p-8 md:p-12">
+        <p class="text-sm uppercase tracking-widest secondary mb-4">Ready for showroom shine?</p>
+        <h2 class="text-3xl md:text-4xl font-heading font-bold mb-4">Book Your Detailing Today</h2>
+        <p class="text-lg mb-8 max-w-2xl mx-auto">
+          Join 166+ satisfied customers who trust us with their vehicles. 
+          Experience the TOP 7 difference today.
+        </p>
+        <div class="space-x-4">
+          <a href="tel:083473 44522" class="relative inline-flex items-center rounded-full bg-white px-6 py-3 text-lg font-medium text-primary hover:bg-primary hover:text-white transition-all shadow-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-1.1 2.12 2 2 0 0 1-2 .06 12.84 12.84 0 0 0-2.81.7A2 2 0 0 1 1.18 5.48l1.89 1.89a2 2 0 0 1 .06 2.12 2 2 0 0 1-2.12 1.1 2 2 0 0 1-1.72-2.22 19.76 19.76 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.07-8.63zM11 5.5a1 1 0 0 1 1 1h2a1 1 0 0 1 0 2h-2a1 1 0 0 1-1-1zM11 9a1 1 0 0 1 1 1h4a1 1 0 0 1 0 2h-4a1 1 0 0 1-1-1z"/>
+            </svg>
+            Call Now
+          </a>
+          <a href="contact.html" class="relative inline-flex items-center rounded-full bg-white border-2 border-primary px-6 py-3 text-lg font-medium text-primary hover:bg-primary hover:text-white transition-all">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H6v-1zm18 9h-6a4 4 0 0 0-4 4V9a4 4 0 0 0 4-4h6zM6 11v6a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-6H6z"/>
+            </svg>
+            Book Visit
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= SHARED FOOTER ========================= -->
+  <footer class="bg-primary/5 border-t border-slate-100/50">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+        <!-- Brand -->
+        <div class="lg:col-span-1">
+          <div class="flex items-center gap-2 mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="primary">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 21 10 21"/>
+            </svg>
+            <span class="text-xl font-heading font-bold">TOP 7 DETAILING</span>
+          </div>
+          <p class="text-slate-500 text-sm">Premium automotive care specialists serving Vadodara with precision and trust.</p>
+          <div class="mt-4 text-sm">
+            <!-- Google Rating -->
+            <div class="flex items-center gap-1">
+              <span class="text-yellow-500 text-xs">★ 5.0</span>
+              <span class="text-slate-500 text-xs">(166 reviews)</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Quick Links -->
+        <nav class="space-y-3 text-sm">
+          <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+          <a href="about.html" class="hover:text-primary transition-colors">About</a>
+          <a href="services.html" class="hover:text-primary transition-colors">Services</a>
+          <a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a>
+          <a href="contact.html" class="hover:text-primary transition-colors">Contact</a>
+        </nav>
+        
+        <!-- Services -->
+        <nav class="space-y-3 text-sm">
+          <span class="font-medium uppercase tracking-wider secondary mb-2">Services</span>
+          <a href="#" class="hover:text-primary transition-colors">Premium Detailing</a>
+          <a href="#" class="hover:text-primary transition-colors">Paint Correction</a>
+          <a href="#" class="hover:text-primary transition-colors">Ceramic Coating</a>
+        </nav>
+        
+        <!-- Location -->
+        <nav class="space-y-3 text-sm">
+          <span class="font-medium uppercase tracking-wider secondary mb-2">Location</span>
+          <p class="hover:text-primary transition-colors">7, Vasna Bhayli Canal Rd,<br>Vasant Vihar, Bhayli,<br>Vadodara, Gujarat 391410</p>
+        </nav>
+        
+        <!-- Contact -->
+        <nav class="space-y-3 text-sm">
+          <span class="font-medium uppercase tracking-wider secondary mb-2">Contact</span>
+          <p class="hover:text-primary transition-colors">📞 083473 44522</p>
+          <p class="hover:text-primary transition-colors">💬 wa.me/918347344522</p>
+          <p class="hover:text-primary transition-colors">🕐 Mon - Sat: By Appointment</p>
+        </nav>
+      </div>
+      
+      <!-- Bottom Bar -->
+      <div class="pt-8 border-t border-slate-100/10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+        <p class="text-slate-500">2024 TOP 7 DETAILING. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+          <a href="about.html" class="hover:text-primary transition-colors">About</a>
+          <a href="services.html" class="hover:text-primary transition-colors">Services</a>
+          <a href="reviews.html" class="hover:text-primary transition-colors">Reviews</a>
+          <a href="contact.html" class="hover:text-primary transition-colors">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= FLOATING WHATSAPP & SCRIPTS ========================= -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    
+    if (mobileMenuBtn && mobileDrawer) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('translate-x-full');
+      });
+    }
+    
+    // Close drawer on link click
+    const mobileLinks = mobileDrawer.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.add('translate-x-full');
+      });
+    });
+  </script>
+  
+  <script>
+    // Intersection Observer for scroll reveal
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+    
+    // Observe all sections with reveal-observer class
+    document.querySelectorAll('[data-reveal]').forEach(el => {
+      el.style.opacity = '1';
+      el.style.transform = 'translateY(0)';
+      el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+      observer.observe(el);
+    });
+  </script>
+  
+  <script>
+    // Floating WhatsApp Button
+    const whatsappDigits = '918347344522';
+    const waUrl = `https://wa.me/${whatsappDigits}`;
+    
+    const waButton = document.createElement('a');
+    waButton.href = waUrl;
+    waButton.className = 'fixed bottom-6 right-6 z-50 rounded-full bg-green-500 p-3 shadow-2xl hover:bg-green-600 transition-colors';
+    waButton.innerHTML = `
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-1.1 2.12 2 2 0 0 1-2 .06 12.84 12.84 0 0 0-2.81.7A2 2 0 0 1 1.18 5.48l1.89 1.89a2 2 0 0 1 .06 2.12 2 2 0 0 1-2.12 1.1 2 2 0 0 1-1.72-2.22 19.76 19.76 0 0 1-8.63-3.07 19.5 19.5 0 0 1-3.07-8.63zM11 5.5a1 1 0 0 1 1 1h2a1 1 0 0 1 0 2h-2a1 1 0 0 1-1-1zM11 9a1 1 0 0 1 1 1h4a1 1 0 0 1 0 2h-4a1 1 0 0 1-1-1z"/>
+      </svg>
+    `;
+    waButton.title = 'Message on WhatsApp';
+    document.body.appendChild(waButton);
+  </script>
+  
+  <script>
+    // Add data-reveal attributes to sections for scroll reveal
+    document.querySelectorAll('section').forEach((section, index) => {
+      section.setAttribute('data-reveal', '');
+      section.style.opacity = '0';
+      section.style.transform = 'translateY(20px)';
+      section.style.transitionDelay = `${index * 0.1}s`;
+    });
+  </script>
+</body>
+</html>

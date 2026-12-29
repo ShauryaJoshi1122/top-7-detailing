@@ -1,0 +1,48 @@
+{
+  "niche": "premium automotive care",
+  "tone": "sleek, precise, trusted",
+  "tagline": "Spotless rides, restored confidence",
+  "primary_hex": "#1F2937",
+  "secondary_hex": "#F59E0B",
+  "accent_hex": "#EF4444",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Fraunces",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "TD",
+  "services": [
+    {
+      "name": "Premium Detailing",
+      "short": "Complete exterior and interior rejuvenation for lasting shine.",
+      "benefit": "Showroom-quality finish that protects your investment."
+    },
+    {
+      "name": "Paint Correction",
+      "short": "Multi-stage polishing to remove swirls, scratches, and oxidation.",
+      "benefit": "Restores original clarity and depth to factory paint."
+    },
+    {
+      "name": "Ceramic Coating",
+      "short": "Professional-grade liquid polymer application for long-term protection.",
+      "benefit": "Hydrophobic surface that repels water and grime for months."
+    },
+    {
+      "name": "Interior Deep Clean",
+      "short": "Steam cleaning and conditioning of all cabin surfaces and fabrics.",
+      "benefit": "Fresh, hygienic cabin that feels like new."
+    },
+    {
+      "name": "Headlight Restoration",
+      "short": "Polishing and sealing to restore clarity to cloudy headlights.",
+      "benefit": "Improved nighttime visibility and modernized vehicle look."
+    },
+    {
+      "name": "Paint Protection Film",
+      "short": "Clear film application to vulnerable areas to prevent rock chips.",
+      "benefit": "Invisible shield that preserves resale value and paint integrity."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
